@@ -1,0 +1,27 @@
+<div class="exchange-history-card p-card">
+  <div class="card-header">
+    <span class="date">{{ dayData.date }}</span>
+  </div>
+
+  <div class="card-body">
+    <div class="card-content">
+      <div class="card-label"><p>OPEN:</p><strong>{{ dayData.open | currency:'BRL':'symbol':'1.2-4' }}</strong></div>
+      <div class="card-label"><p>HIGH:</p><strong>{{ dayData.high | currency:'BRL':'symbol':'1.2-4' }}</strong></div>
+    </div>
+
+    <div class="card-content">
+      <div class="card-label"><p>CLOSE:</p> <strong>{{ dayData.close | currency:'BRL':'symbol':'1.2-4' }}</strong></div>
+      <div class="card-label"><p>LOW:</p><strong>{{ dayData.low | currency:'BRL':'symbol':'1.2-4' }}</strong></div>
+    </div>
+
+    <div class="card-content">
+      <div class="card-label"><p>CLOSE DIFF (%):</p>
+        <span [ngClass]="{'negative': dayData.diff < 0, 'positive': dayData.diff > 0}">
+          {{ dayData.diff | number: '1.2-2' }}%
+        </span>
+        <i *ngIf="dayData.diff < 0" class="pi pi-chevron-down negative" style="font-size: 24px;"></i>
+        <i *ngIf="dayData.diff > 0" class="pi pi-chevron-up positive" style="font-size: 24px;"></i>
+      </div>
+    </div>
+  </div>
+</div>

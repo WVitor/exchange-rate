@@ -1,0 +1,51 @@
+.exchange-history-card {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+
+  .card-header {
+    font-weight: 600;
+    color: #07B0FB;
+    font-size: 14px;
+    line-height: 22px;
+    letter-spacing: 0px;
+    text-align: start;
+    height: 22px;
+  }
+
+  .card-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .card-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    p{
+      font-size: 11px;
+      line-height: 14px;
+      letter-spacing: 0px;
+      font-weight: 500;
+    }
+  }
+
+  .row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+  }
+
+  .negative {
+    color: red;
+  }
+
+  .positive {
+    color: green;
+  }
+}

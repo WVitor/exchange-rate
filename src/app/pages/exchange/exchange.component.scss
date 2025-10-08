@@ -1,0 +1,273 @@
+.exchange-container {
+  min-width: 400px;
+  margin: 0 auto;
+  text-align: center;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.exchange-content {
+  padding: 1rem;
+}
+
+.logo-container{
+  .logo {
+    width: 159.75px;
+    height: 44px;
+    top: 16px;
+    left: 100px;
+  }
+
+  p-divider .p-divider-horizontal.p-divider-left{
+    height: 2px;
+    top: 76px;
+    left: 15px;
+  }
+
+  h2 {
+    color: #07B0FB;
+    line-height: 30px;
+    letter-spacing: 0px;
+    font-weight: 700;
+    font-size: 24px;
+    height: 30px;
+    top: 110px;
+    left: 65px;
+  }
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  input {
+
+    height: 56px;
+    background-color: #f4f4f4;
+  }
+
+  input::placeholder{
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0px;
+  }
+
+  .exchange-btn {
+    background-color: #07B0FB; /* cor do fundo */
+    height: 48px;              /* altura hug */
+    border-radius: 100px;      /* borda arredondada */
+    padding: 4px 16px;         /* padding top/bottom e left/right */
+    font-weight: bold;         /* opcional: deixa o texto mais visível */
+    display: inline-flex;      /* garante alinhamento horizontal */
+    align-items: center;       /* centraliza verticalmente o texto */
+    justify-content: center;   /* centraliza horizontalmente */
+    border: none;              /* remove borda padrão do botão */
+    cursor: pointer;           /* cursor pointer */
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0%;
+    line-height: 24px;
+  }
+
+}
+
+.result-container {
+
+  .exchange-date-content{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+  }
+
+  .exchange-date-label{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+  }
+
+  .exchange-date-text{
+    padding: 0;
+    margin: 0;
+    height: 28px;
+    top: 370px;
+    left: 15px;
+    line-height: 28px;
+    font-size: 18px;
+    letter-spacing: 0px;
+    font-weight: 600;
+    color: #262626;
+  }
+
+  .exchange-date {
+    padding: 0;
+    margin: 0;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: 0px;
+    color: #333333;
+    height: 18px;
+    top: 397px;
+    left: 15px;
+  }
+
+  .exchange-date-currency {
+    color: #07B0FB;
+    align-content: center;
+
+    h2 {
+      margin: 0;
+    }
+  }
+
+
+
+
+.rate-value {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 92px;
+  background-color: rgba(7, 176, 251, 0.1); /* 10% de opacidade no fundo */
+}
+
+.value {
+  color: #07B0FB;
+  font-weight: bold;
+  font-size: 32px;
+  line-height: 40px;
+}
+
+  .history-divider {
+    border: none;              /* remove estilo padrão */
+    height: 2px;               /* espessura */
+    background-color: #07B0FB; /* cor personalizada */
+    margin: 0 !important;            /* espaçamento vertical */
+  }
+
+  .history-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    border-top: 1px solid #ccc;
+    padding-top: 1rem;
+
+    p {
+      font-size: 16px;
+      color: #262626;
+      line-height: 24px;
+      font-weight: 600;
+      letter-spacing: 0px;
+    }
+
+    button {
+      color: #07B0FB;
+      background: none;
+      border: none;
+      width: 24px;
+      height: 24px;
+    }
+
+    button:focus {
+      box-shadow: none;
+    }
+  }
+}
+
+footer {
+  background-color: #07B0FB;
+  line-height: 16px;
+  font-weight: 400;
+  letter-spacing: 0px;
+  height: 30px;
+  color: #FFFFFF;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+  .history-divider {
+    border: none;              /* remove estilo padrão */
+    height: 2px;               /* espessura */
+    background-color: #07B0FB; /* cor personalizada */
+  }
+
+  .divider {
+    border: none;              /* remove estilo padrão */
+    height: 2px;               /* espessura */
+    background-color: #D9D9D9; /* cor personalizada */
+    margin: 20px, 0px !important;
+  }
+
+.exchange-history-card {
+  margin: 1rem;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+
+  .card-header {
+    font-weight: bold;
+    color: #007bff;
+    margin-bottom: 0.5rem;
+  }
+
+  .row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+  }
+
+  .negative {
+    color: red;
+  }
+
+  .positive {
+    color: green;
+  }
+}
+
+.history-container{
+  padding: 1rem;
+  background-color: #F4F4F4;
+}
+
+.p-float-label {
+  width: 100%;
+}
+
+.p-inputtext {
+  width: 100%;
+  background: #f6f6f6;
+  border: none;
+  border-bottom: 1px solid #d9d9d9;
+  padding: 1rem;
+  font-size: 1.2rem;
+  border-radius: none;
+}
+
+.p-inputtext:focus {
+  box-shadow: none;
+  border-bottom: 2px solid #07B0FB;
+}
+
+.p-float-label label {
+  color: #07B0FB;
+  font-weight: 500;
+}
+
+
+:host ::ng-deep .history-carousel .p-carousel-items-container {
+  gap: 10px;
+}

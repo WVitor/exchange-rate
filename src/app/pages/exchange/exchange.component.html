@@ -1,0 +1,95 @@
+<div class="exchange-container">
+  <!-- Header -->
+  <div class="exchange-content">
+    <div class="logo-container">
+      <img src="assets/icons/logo.png" alt="Action Labs" class="logo" />
+      <hr class="divider"/>
+      <h2>BRL EXCHANGE RATE</h2>
+    </div>
+
+    <!-- Search input -->
+    <div class="input-container">
+      <input
+        pInputText
+        type="text"
+        placeholder="Enter the currency code"
+        [(ngModel)]="currencyCode"
+      />
+      <button
+        pButton
+        label="EXCHANGE RESULT"
+        class="exchange-btn"
+        (click)="onCheckRate()"
+      ></button>
+    </div>
+
+    <hr *ngIf="exchangeNow" class="divider" style="margin: 1.5rem 0px;"/>
+
+    <!-- Result section -->
+    <div *ngIf="exchangeNow" class="result-container">
+      <div class="exchange-date-content">
+
+        <div class="exchange-date-label">
+          <p class="exchange-date-text">Exchange rate now</p>
+          <p class="exchange-date">{{ exchangeNow.date }}</p>
+        </div>
+
+        <div class="exchange-date-currency">
+          <h2>{{targetCode}}/BRL</h2>
+        </div>
+      </div>
+
+      <div class="rate-value">
+        <p class="value">{{ exchangeNow.close | currency:'BRL':'symbol':'1.2-2' }}</p>
+      </div>
+
+      <!-- Toggle history -->
+      <div class="history-toggle">
+        <p>LAST 30 DAYS</p>
+        <button pButton icon="pi {{historyVisible ? 'pi-minus' : 'pi-plus'}}" (click)="onToggleHistory()"></button>
+      </div>
+    </div>
+
+    <!-- History section -->
+    <div *ngIf="historyVisible" class="history-container">
+
+      <ng-container *ngIf="(isMobile$ | async) === true">
+        <app-card-exchange
+          *ngFor="let item of historyData"
+          [dayData]="item"
+        ></app-card-exchange>
+      </ng-container>
+
+      <ng-container *ngIf="(isMobile$ | async) === false">
+        <p-carousel
+        [value]="historyData"
+        [numVisible]="4"
+        [numScroll]="4"
+        [circular]="true"
+        [autoplayInterval]="3000"     
+        [responsiveOptions]="responsiveOptions"
+        [showIndicators]="true"
+        [showNavigators]="true"
+        styleClass="history-carousel"
+        > 
+          <ng-template pTemplate="item" let-dayData>
+            <app-card-exchange
+              [dayData]="dayData"
+            ></app-card-exchange>
+          </ng-template>
+        </p-carousel>
+      </ng-container>
+
+    </div>
+
+    <hr *ngIf="exchangeNow" class="history-divider" style="margin: 0;"/>
+
+  </div>
+
+
+
+  <!-- Footer -->
+  <footer>
+    <p>Copyright 2025 - Action Labs</p>
+  </footer>
+</div>
